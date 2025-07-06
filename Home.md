@@ -1,5 +1,8 @@
 Welcome to the semaphore wiki!
 
+![image](https://github.com/user-attachments/assets/fb02bd20-d269-429e-a94e-690e6c6b084f)
+
+
 # Features
 
 <details>
