@@ -28,6 +28,7 @@ Welcome to the semaphore wiki!
 <details>
 <summary>- ⏯️ Resumable Streams</summary>
 <p>Resume, or replay chat streams for uninterrupted workflows.</p>
+<img src="https://github.com/user-attachments/assets/8a919c00-c2ed-4c12-bf77-29505bfbe9e1">
 </details>
 
 <details>
