@@ -45,7 +45,7 @@ Welcome to the semaphore wiki!
 <details>
 <summary>- 🌙 Dark Mode</summary>
 <p>Switch between light and dark themes for comfortable browsing.</p>
-<img src="https://github.com/user-attachments/assets/a3d6c0aa-49f5-4e0c-942f-781042c437c1">
+<img src="https://github.com/user-attachments/assets/aba0d1eb-e95c-48c4-91a9-27d7493b758a">
 </details>
 
 <details>
