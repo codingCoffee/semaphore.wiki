@@ -10,7 +10,8 @@ Welcome to the semaphore wiki!
 
 <details>
 <summary>- 🔒 Authentication & Sync</summary>
-Secure your conversations and sync chats across devices.
+Secure your conversations and sync chats across devices with Google Login
+<img src="https://github.com/user-attachments/assets/891a74f4-f577-4f1f-a308-595959aa8c39">
 </details>
 
 <details>
@@ -21,6 +22,7 @@ Works smoothly in all modern web browsers—no installation required.
 <details>
 <summary>- 🔍 Web Search (Beta)</summary>
 Fetch information from the web right within your chat (experimental feature).
+<img src="https://github.com/user-attachments/assets/615add68-c220-43d7-8e75-d2152018522e">
 </details>
 
 <details>
