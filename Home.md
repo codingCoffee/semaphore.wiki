@@ -33,26 +33,31 @@ Welcome to the semaphore wiki!
 <details>
 <summary>- 📊 MermaidJS Diagram Renders</summary>
 <p>Visualize diagrams and flowcharts with MermaidJS integration.</p>
+<img src="https://github.com/user-attachments/assets/765e4e1c-1418-43bc-9bb4-c4380bdf3903">
 </details>
 
 <details>
 <summary>- 💡 Code Syntax Highlighting</summary>
 <p>Enjoy beautifully highlighted code snippets for better readability.</p>
+<img src="https://github.com/user-attachments/assets/c13f89f8-0f63-4d54-a45f-57563fa31fcb">
 </details>
 
 <details>
 <summary>- 🌙 Dark Mode</summary>
 <p>Switch between light and dark themes for comfortable browsing.</p>
+<img src="https://github.com/user-attachments/assets/a3d6c0aa-49f5-4e0c-942f-781042c437c1">
 </details>
 
 <details>
 <summary>- 🔑 Bring Your Own Keys</summary>
 <p>Use your own API keys for enhanced privacy and customization.</p>
+<img src="https://github.com/user-attachments/assets/a0c669a6-3777-4416-a288-aa45d75795cb">
 </details>
 
 <details>
 <summary>- 📱 Mobile Friendly</summary>
 <p>Fully responsive design for a great experience on smartphones and tablets.</p>
+<img src="https://github.com/user-attachments/assets/434a3f8c-3dcb-4970-ad4a-8135afd356eb">
 </details>
 
 
